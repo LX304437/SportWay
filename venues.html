@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>场馆查询 — SportWay</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / 场馆查询</div>
+    <h1>场馆查询</h1>
+    <p>按需求组合筛选，找到合适的体育场馆。</p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="search-toolbar">
+      <div class="search-bar" style="max-width:none;flex:1;box-shadow:none;border:1px solid var(--line);background:#fff">
+        <input type="text" id="searchInput" placeholder="输入场馆名称 / 地区 / 运动项目" autocomplete="off">
+        <button class="btn btn-ghost" id="clearSearch" title="清空搜索">✕</button>
+      </div>
+      <button class="btn btn-primary" id="searchBtn">搜索</button>
+    </div>
+
+    <div class="notice" id="priceNotice" style="display:none">未指定运动项目，价格筛选按任意项目分别匹配。建议先选择运动项目，结果会更准确。</div>
+
+    <div class="finder-layout">
+      <aside class="filter-panel" id="filterPanel"></aside>
+      <main>
+        <div class="result-summary">
+          <div>找到 <b id="resultCount">0</b> 个符合条件的场馆</div>
+          <div class="active-filters" id="activeFilters"></div>
+        </div>
+        <div class="results-grid" id="resultsGrid"></div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/venues.js"></script>
+</body>
+</html>

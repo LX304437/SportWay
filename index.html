@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportWay — 体育场馆查询与室内实景导航平台</title>
+<meta name="description" content="SportWay：查找体育场馆、比较价格与设施，并通过实景照片导航找到场馆内的目的地。">
+<link rel="stylesheet" href="css/style.css?v=20261219h">
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- 主视觉 -->
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="eyebrow">查场馆 · 比信息 · 找路线</span>
+    <h1>找到场馆，<span>直达目的地</span></h1>
+    <p class="lead-cn">搜索体育场馆，比较价格与设施，再跟着实景照片走到馆内具体位置。</p>
+    <div class="hero-search-wrap" id="heroSearchWrap">
+      <div class="search-toolbar" style="margin-bottom:0">
+        <div class="search-bar" style="max-width:none;flex:1;box-shadow:none;border:1px solid rgba(255,255,255,.45);background:#fff">
+          <input type="text" id="heroKeyword" placeholder="输入场馆名称 / 地区 / 运动项目" autocomplete="off">
+        </div>
+        <button class="btn btn-accent" id="heroSearchBtn">搜索场馆</button>
+      </div>
+      <div class="hero-search-results" id="heroSearchResults" style="display:none"></div>
+    </div>
+    <div class="hero-quick">
+      <span>热门搜索：</span>
+      <button type="button" data-kw="羽毛球">羽毛球</button>
+      <button type="button" data-kw="游泳">游泳</button>
+      <button type="button" data-kw="乒乓球">乒乓球</button>
+      <button type="button" data-kw="邱德拔">邱德拔体育馆</button>
+      <button type="button" data-kw="五四">五四体育中心</button>
+    </div>
+    <div class="hero-stats">
+      <div><b>4</b><span>收录场馆</span></div>
+      <div><b>116</b><span>价格与开放记录</span></div>
+      <div><b>5</b><span>实景导航路线</span></div>
+      <div><b>34</b><span>导航实景节点</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 核心功能 -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">三个步骤，一次完成</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔎</div>
+        <h3>场馆查询</h3>
+        <p>按运动项目、地区、价格区间、开放时段与配套设施筛选场馆，多条件组合查找最合适的场地。</p>
+        <a class="btn btn-outline btn-sm" href="venues.html">开始查找 →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚖️</div>
+        <h3>场馆对比</h3>
+        <p>将最多 3 个场馆并排比较：价格、设施、场地数量一目了然，关键差异高亮标注。</p>
+        <a class="btn btn-outline btn-sm" href="compare.html">查看对比 →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧭</div>
+        <h3>室内导航</h3>
+        <p>通过室内平面图、真实场景照片与已核验的方向箭头，一步步找到场馆内部的具体位置。</p>
+        <a class="btn btn-outline btn-sm" href="navigation.html">体验导航 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 推荐场馆 -->
+<section class="section-sm" style="background:#eef3f4">
+  <div class="container">
+    <h2 class="section-title">推荐场馆</h2>
+    <div class="recommend-grid" id="recommendGrid"></div>
+  </div>
+</section>
+
+<!-- 室内导航介绍 -->
+<section class="section">
+  <div class="container">
+    <div class="nav-feature">
+      <div class="nf-visual">
+        <img src="assets/indoor/route_4/R4-N10_pool.jpg" alt="邱德拔体育馆室内实景照片">
+        <div class="nf-chip">📍 实景照片 · 方向已核验</div>
+      </div>
+      <div class="nf-body">
+        <h3>进馆之后，不再迷路</h3>
+        <p>进入大型体育馆后，普通地图只能带你到建筑门口。SportWay 提供从入口到目的地的室内路线：先看平面图了解楼层关系，再跟着实景照片与红色箭头逐段前进。</p>
+        <ul>
+          <li>5 条预设路线，覆盖 34 个实景导航节点</li>
+          <li>跨层路线乘 5 号电梯直达 B2，出电梯后按左右分岔指引前行</li>
+          <li>三种浏览模式自由切换：室内地图 / 实景照片 / 文字步骤</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="navigation.html">体验室内导航 →</a>
+          <a class="btn btn-ghost" href="detail.html?venue=V01">查看邱德拔体育馆详情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/data.js?v=20261219e"></script>
+<script src="js/common.js?v=20261219e"></script>
+<script src="js/home.js?v=20261219h"></script>
+</body>
+</html>

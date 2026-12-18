@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>场馆对比 — SportWay</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <a href="venues.html">场馆查询</a> / 场馆对比</div>
+    <h1>场馆对比</h1>
+    <p>并排比较不同场馆，选出最合适的一个。最多同时比较 3 个场馆。</p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="compare-bar" id="compareBar"></div>
+
+    <div class="notice" style="display:block">
+      💡 价格比较规则：只有「运动项目 + 计价单位 + 适用时段 + 价格类型」完全相同的记录才做高低比较并标注最低价；不同口径只并排展示，不排序。设施「未知」不以「无」代替。场地材质、公共交通等信息数据库中暂无字段，统一显示「暂无数据」。
+    </div>
+
+    <div id="compareContent"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/compare.js"></script>
+</body>
+</html>
